@@ -191,7 +191,7 @@ const slides = [
                 "images/ruse/3.jpg",
             ],
             text: "Obisk dijakov iz Ruš 🇸🇮"
-        },*/
+        },
     {
         images: [
             "images/obisk-svedov-1/1.jpg",
@@ -199,7 +199,7 @@ const slides = [
             "images/obisk-svedov-1/3.jpg",
         ],
         text: "Obisk švedskih dijakov iz Örebra 🇸🇪"
-    },
+    },*/
     {
         images: [
             "images/rim-umetnost/1.jpg",
@@ -224,11 +224,19 @@ const slides = [
         ],
         text: "Dijaki drugih razredov v Rimu 🇮🇹"
     },
+    {
+        images: [
+            "images/knjizni-sejem/1.jpg",
+            "images/knjizni-sejem/2.jpg",
+            "images/knjizni-sejem/3.jpg",
+        ],
+        text: "Dijaki drugih razredov na knjižnem sejmu 🇸🇮"
+    },
 ];
 
 let currentSlide = 0;
 
-const displayTime = 4500;
+const displayTime = 4800;
 
 
 function shuffleSlides() {
