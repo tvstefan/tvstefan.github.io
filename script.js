@@ -199,7 +199,7 @@ const slides = [
             "images/obisk-svedov-1/3.jpg",
         ],
         text: "Obisk švedskih dijakov iz Örebra 🇸🇪"
-    },*/
+    },
     {
         images: [
             "images/rim-umetnost/1.jpg",
@@ -207,7 +207,7 @@ const slides = [
             "images/rim-umetnost/3.jpg",
         ],
         text: "Muzej sodobne umetnosti v Rimu 🇮🇹"
-    },
+    },*/
     {
         images: [
             "images/obisk-svedov-2/1.jpg",
@@ -231,6 +231,14 @@ const slides = [
             "images/knjizni-sejem/3.jpg",
         ],
         text: "Dijaki drugih razredov na knjižnem sejmu 🇸🇮"
+    },
+    {
+        images: [
+            "images/las-canteras-beach/1.jpg",
+            "images/las-canteras-beach/2.jpg",
+            "images/las-canteras-beach/3.jpg",
+        ],
+        text: "Dijaki 4.E razreda v Las Palmasu 🇪🇸"
     },
 ];
 
