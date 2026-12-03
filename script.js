@@ -207,7 +207,7 @@ const slides = [
             "images/rim-umetnost/3.jpg",
         ],
         text: "Muzej sodobne umetnosti v Rimu 🇮🇹"
-    },*/
+    },
     {
         images: [
             "images/obisk-svedov-2/1.jpg",
@@ -215,7 +215,7 @@ const slides = [
             "images/obisk-svedov-2/3.jpg",
         ],
         text: "Obisk švedskih dijakov iz Örebra 🇸🇪"
-    },
+    },*/
     {
         images: [
             "images/rim-2r-1/1.jpg",
@@ -239,6 +239,14 @@ const slides = [
             "images/las-canteras-beach/3.jpg",
         ],
         text: "Dijaki 4.E razreda v Las Palmasu 🇪🇸"
+    },
+    {
+        images: [
+            "images/sola-v-kulturi/1.jpg",
+            "images/sola-v-kulturi/2.jpg",
+            "images/sola-v-kulturi/3.jpg",
+        ],
+        text: "Šola v kulturi 🇸🇮"
     },
 ];
 
