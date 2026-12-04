@@ -215,7 +215,7 @@ const slides = [
             "images/obisk-svedov-2/3.jpg",
         ],
         text: "Obisk švedskih dijakov iz Örebra 🇸🇪"
-    },*/
+    },
     {
         images: [
             "images/rim-2r-1/1.jpg",
@@ -223,7 +223,7 @@ const slides = [
             "images/rim-2r-1/3.jpg",
         ],
         text: "Dijaki drugih razredov v Rimu 🇮🇹"
-    },
+    },*/
     {
         images: [
             "images/knjizni-sejem/1.jpg",
@@ -247,6 +247,14 @@ const slides = [
             "images/sola-v-kulturi/3.jpg",
         ],
         text: "Šola v kulturi 🇸🇮"
+    },
+    {
+        images: [
+            "images/las-palmas-1/1.jpg",
+            "images/las-palmas-1/2.jpg",
+            "images/las-palmas-1/3.jpg",
+        ],
+        text: "Delavnice na otoku Gran Canaria 🇮🇨"
     },
 ];
 
