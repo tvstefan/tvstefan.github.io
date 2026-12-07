@@ -256,6 +256,32 @@ const slides = [
         ],
         text: "Delavnice na otoku Gran Canaria 🇮🇨"
     },
+    /*
+    {
+        images: [
+            "images/sola-laspalmas/1.jpg",
+            "images/sola-laspalmas/2.jpg",
+            "images/sola-laspalmas/3.jpg",
+        ],
+        text: "Delavnice na šoli IES Politecnico 🇮🇨"
+    },
+    {
+        images: [
+            "images/turisticneznamenitosti-laspalmas/1.jpg",
+            "images/turisticneznamenitosti-laspalmas/2.jpg",
+            "images/turisticneznamenitosti-laspalmas/3.jpg",
+        ],
+        text: "Poletno podnebje na otoku Gran Canaria 🇮🇨"
+    },
+    {
+        images: [
+            "images/hrana-laspalmas/1.jpg",
+            "images/hrana-laspalmas/2.jpg",
+            "images/hrana-laspalmas/3.jpg",
+        ],
+        text: "Prepuščanje kulinaričnim užitkom Kanarskih otokov 🇮🇨"
+    },
+    */
 ];
 
 let currentSlide = 0;
