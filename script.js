@@ -223,7 +223,7 @@ const slides = [
             "images/rim-2r-1/3.jpg",
         ],
         text: "Dijaki drugih razredov v Rimu 🇮🇹"
-    },*/
+    },
     {
         images: [
             "images/knjizni-sejem/1.jpg",
@@ -248,6 +248,7 @@ const slides = [
         ],
         text: "Šola v kulturi 🇸🇮"
     },
+    */
     {
         images: [
             "images/las-palmas-1/1.jpg",
@@ -256,7 +257,6 @@ const slides = [
         ],
         text: "Delavnice na otoku Gran Canaria 🇮🇨"
     },
-    /*
     {
         images: [
             "images/sola-laspalmas/1.jpg",
@@ -271,7 +271,7 @@ const slides = [
             "images/turisticneznamenitosti-laspalmas/2.jpg",
             "images/turisticneznamenitosti-laspalmas/3.jpg",
         ],
-        text: "Poletno podnebje na otoku Gran Canaria 🇮🇨"
+        text: "Prijetno podnebje na otoku Gran Canaria 🇮🇨"
     },
     {
         images: [
@@ -281,7 +281,6 @@ const slides = [
         ],
         text: "Prepuščanje kulinaričnim užitkom Kanarskih otokov 🇮🇨"
     },
-    */
 ];
 
 let currentSlide = 0;
