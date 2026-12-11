@@ -223,7 +223,7 @@ const slides = [
             "images/turisticneznamenitosti-laspalmas/2.jpg",
             "images/turisticneznamenitosti-laspalmas/3.jpg",
         ],
-        text: "Prijetno podnebje na otoku Gran Canaria 🇮🇨"
+        text: "Erasmus+ na otoku Gran Canaria 🇪🇺"
     },
     {
         images: [
