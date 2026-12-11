@@ -130,14 +130,6 @@ const slides = [
         },
         {
             images: [
-                "images/praksa/1.jpg",
-                "images/praksa/2.jpg",
-                "images/praksa/3.jpg",
-            ],
-            text: "Delovna praksa 🛠️"
-        },
-        {
-            images: [
                 "images/stem-teden1/1.jpg",
                 "images/stem-teden1/2.jpg",
                 "images/stem-teden1/3.jpg",
@@ -162,27 +154,11 @@ const slides = [
         },
         {
             images: [
-                "images/sport/1.jpg",
-                "images/sport/2.jpg",
-                "images/sport/3.jpg",
-            ],
-            text: "Športna tekmovanja 🏆"
-        },
-        {
-            images: [
                 "images/sprejem1R/1.jpg",
                 "images/sprejem1R/2.jpg",
                 "images/sprejem1R/3.jpg",
             ],
             text: "Sprejem dijakov prvih razredov 🤓"
-        },
-        {
-            images: [
-                "images/VR/1.jpg",
-                "images/VR/2.jpg",
-                "images/VR/3.jpg",
-            ],
-            text: "Tečaj VR programiranja 🥽"
         },
         {
             images: [
@@ -210,6 +186,63 @@ const slides = [
     },
     {
         images: [
+            "images/las-canteras-beach/1.jpg",
+            "images/las-canteras-beach/2.jpg",
+            "images/las-canteras-beach/3.jpg",
+        ],
+        text: "Dijaki 4.E razreda v Las Palmasu 🇪🇸"
+    },
+    {
+        images: [
+            "images/sola-laspalmas/1.jpg",
+            "images/sola-laspalmas/2.jpg",
+            "images/sola-laspalmas/3.jpg",
+        ],
+        text: "Delavnice na šoli IES Politecnico 🇮🇨"
+    },
+    {
+        images: [
+            "images/hrana-laspalmas/1.jpg",
+            "images/hrana-laspalmas/2.jpg",
+            "images/hrana-laspalmas/3.jpg",
+        ],
+        text: "Prepuščanje kulinaričnim užitkom Kanarskih otokov 🇮🇨"
+    },
+    {
+        images: [
+            "images/knjizni-sejem/1.jpg",
+            "images/knjizni-sejem/2.jpg",
+            "images/knjizni-sejem/3.jpg",
+        ],
+        text: "Dijaki drugih razredov na knjižnem sejmu 🇸🇮"
+    },
+    */
+    {
+        images: [
+            "images/turisticneznamenitosti-laspalmas/1.jpg",
+            "images/turisticneznamenitosti-laspalmas/2.jpg",
+            "images/turisticneznamenitosti-laspalmas/3.jpg",
+        ],
+        text: "Prijetno podnebje na otoku Gran Canaria 🇮🇨"
+    },
+    {
+        images: [
+            "images/las-palmas-1/1.jpg",
+            "images/las-palmas-1/2.jpg",
+            "images/las-palmas-1/3.jpg",
+        ],
+        text: "Delavnice na otoku Gran Canaria 🇮🇨"
+    },
+    {
+        images: [
+            "images/sola-v-kulturi/1.jpg",
+            "images/sola-v-kulturi/2.jpg",
+            "images/sola-v-kulturi/3.jpg",
+        ],
+        text: "Šola v kulturi 🇸🇮"
+    },
+    {
+        images: [
             "images/obisk-svedov-2/1.jpg",
             "images/obisk-svedov-2/2.jpg",
             "images/obisk-svedov-2/3.jpg",
@@ -226,60 +259,35 @@ const slides = [
     },
     {
         images: [
-            "images/knjizni-sejem/1.jpg",
-            "images/knjizni-sejem/2.jpg",
-            "images/knjizni-sejem/3.jpg",
+            "images/VR/1.jpg",
+            "images/VR/2.jpg",
+            "images/VR/3.jpg",
         ],
-        text: "Dijaki drugih razredov na knjižnem sejmu 🇸🇮"
+        text: "Tečaj VR programiranja 🥽"
     },
     {
         images: [
-            "images/las-canteras-beach/1.jpg",
-            "images/las-canteras-beach/2.jpg",
-            "images/las-canteras-beach/3.jpg",
+            "images/sport/1.jpg",
+            "images/sport/2.jpg",
+            "images/sport/3.jpg",
         ],
-        text: "Dijaki 4.E razreda v Las Palmasu 🇪🇸"
+        text: "Športna tekmovanja 🏆"
     },
     {
         images: [
-            "images/sola-v-kulturi/1.jpg",
-            "images/sola-v-kulturi/2.jpg",
-            "images/sola-v-kulturi/3.jpg",
+            "images/praksa/1.jpg",
+            "images/praksa/2.jpg",
+            "images/praksa/3.jpg",
         ],
-        text: "Šola v kulturi 🇸🇮"
-    },
-    */
-    {
-        images: [
-            "images/las-palmas-1/1.jpg",
-            "images/las-palmas-1/2.jpg",
-            "images/las-palmas-1/3.jpg",
-        ],
-        text: "Delavnice na otoku Gran Canaria 🇮🇨"
+        text: "Delovna praksa 🛠️"
     },
     {
         images: [
-            "images/sola-laspalmas/1.jpg",
-            "images/sola-laspalmas/2.jpg",
-            "images/sola-laspalmas/3.jpg",
+            "images/rastem/1.jpg",
+            "images/rastem/2.jpg",
+            "images/rastem/3.jpg",
         ],
-        text: "Delavnice na šoli IES Politecnico 🇮🇨"
-    },
-    {
-        images: [
-            "images/turisticneznamenitosti-laspalmas/1.jpg",
-            "images/turisticneznamenitosti-laspalmas/2.jpg",
-            "images/turisticneznamenitosti-laspalmas/3.jpg",
-        ],
-        text: "Prijetno podnebje na otoku Gran Canaria 🇮🇨"
-    },
-    {
-        images: [
-            "images/hrana-laspalmas/1.jpg",
-            "images/hrana-laspalmas/2.jpg",
-            "images/hrana-laspalmas/3.jpg",
-        ],
-        text: "Prepuščanje kulinaričnim užitkom Kanarskih otokov 🇮🇨"
+        text: "Festival znanosti RaSTEM 🧠"
     },
 ];
 
