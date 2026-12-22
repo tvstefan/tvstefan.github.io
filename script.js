@@ -306,6 +306,22 @@ const slides = [
         ],
         text: "Zmagovalci odbojkarskega turnirja 🏐"
     },
+    {
+        images: [
+            "images/jezikovni-teden/1.jpg",
+            "images/jezikovni-teden/2.jpg",
+            "images/jezikovni-teden/3.jpg",
+        ],
+        text: "Jezikovni teden v Ljubljani 🇸🇮"
+    },
+    {
+        images: [
+            "images/turisticneznamenitosti-laspalmas/1.jpg",
+            "images/turisticneznamenitosti-laspalmas/2.jpg",
+            "images/turisticneznamenitosti-laspalmas/3.jpg",
+        ],
+        text: "Erasmus+ na otoku Gran Canaria 🇪🇺"
+    },
 ];
 
 let currentSlide = 0;
