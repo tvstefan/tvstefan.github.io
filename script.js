@@ -216,7 +216,7 @@ const slides = [
         ],
         text: "Dijaki drugih razredov na knjižnem sejmu 🇸🇮"
     },
-    */
+    FROM HERE ON: open day
     {
         images: [
             "images/turisticneznamenitosti-laspalmas/1.jpg",
@@ -288,6 +288,23 @@ const slides = [
             "images/rastem/3.jpg",
         ],
         text: "Festival znanosti RaSTEM 🧠"
+    },
+    */
+    {
+        images: [
+            "images/bozicni-odbojkarski-turnir/1.jpg",
+            "images/bozicni-odbojkarski-turnir/2.jpg",
+            "images/bozicni-odbojkarski-turnir/3.jpg",
+        ],
+        text: "Božični odbojkarski turnir 🎅"
+    },
+    {
+        images: [
+            "images/zmagovalci-bozicnega-odbojkarskega-turnirja/1.jpg",
+            "images/zmagovalci-bozicnega-odbojkarskega-turnirja/2.jpg",
+            "images/zmagovalci-bozicnega-odbojkarskega-turnirja/3.jpg",
+        ],
+        text: "Zmagovalci odbojkarskega turnirja 🏐"
     },
 ];
 
